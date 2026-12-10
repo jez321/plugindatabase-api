@@ -10,7 +10,7 @@ const fs = require('fs');
 const app = express();
 const router = express.Router();
 router.use(cors());
-router.options('*', cors());
+router.options('/{*splat}', cors());
 
 app.listen(3001, () => {
 	console.log("Server running on port 3001");
